@@ -91,7 +91,7 @@ The project uses real historical electricity prices but does not contain actual 
 
 ## 6. Analytical Methodology
 
-### Stage 1 — Data Acquisition and Preparation
+### Stage 1 - Data Acquisition and Preparation
 
 - Acquisition of historical electricity price data from PSE.
 - Conversion of source data into an analytical dataset.
@@ -99,7 +99,7 @@ The project uses real historical electricity prices but does not contain actual 
 - Preparation of date and time variables.
 - Verification of missing values and duplicate records.
 
-### Stage 2 — Exploratory Data Analysis
+### Stage 2 - Exploratory Data Analysis
 
 Analysis of electricity market price behavior, including:
 
@@ -110,13 +110,13 @@ Analysis of electricity market price behavior, including:
 - Intraday price patterns.
 - Identification of favorable energy procurement periods.
 
-### Stage 3 — Industrial Consumption Simulation
+### Stage 3 - Industrial Consumption Simulation
 
 Development of a synthetic industrial electricity consumption profile representing production and non-production hours.
 
 The simulated consumption profile was combined with historical electricity prices to calculate baseline electricity procurement costs.
 
-### Stage 4 — Energy Cost Optimization
+### Stage 4 - Energy Cost Optimization
 
 The optimization scenario assumes that a portion of industrial electricity consumption can be shifted between time periods.
 
@@ -124,7 +124,7 @@ The model reallocates flexible electricity consumption towards lower-priced peri
 
 The baseline scenario is compared with an optimized scenario assuming 20% production flexibility.
 
-### Stage 5 — Financial Analysis
+### Stage 5 - Financial Analysis
 
 The financial assessment includes:
 
@@ -135,13 +135,13 @@ The financial assessment includes:
 - Consumption-weighted electricity prices.
 - Identification of months with the highest savings potential.
 
-### Stage 6 — Sensitivity Analysis
+### Stage 6 - Sensitivity Analysis
 
 Additional scenarios were analyzed to evaluate the relationship between production flexibility and potential electricity cost savings.
 
 The purpose of this analysis is to demonstrate how different levels of operational flexibility may influence financial performance.
 
-### Stage 7 — Business Intelligence Reporting
+### Stage 7 - Business Intelligence Reporting
 
 The analytical results were presented in a four-page Power BI report designed to support business interpretation and decision-making.
 
